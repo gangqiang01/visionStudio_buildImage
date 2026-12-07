@@ -1,0 +1,29 @@
+db:
+  postgre:
+    db_name: ithings
+    host: 172.21.73.126
+    max_idle_conns: 5
+    max_open_conns: 10
+    passwd: advantech1990
+    port: 5432
+    usr: postgres
+  sqlite:
+    dbpath: "./data/studio.db"
+    log_level: "info"
+  used: sqlite
+log:
+  file_logger: true
+  # 单个运行日志文件最大多少 MB 后触发切割归档（默认 100）
+  max_size_mb: 100
+  # 归档日志最多保留多少天，超过的自动删除（默认 30）
+  max_age_days: 30
+  # 最多保留多少个归档日志文件，超过的自动删除最旧的（默认 10）
+  max_backups: 10
+webserver:
+  bind_address: :8080
+  ssl: false
+  ssl_cert_file: ""
+  ssl_key_file: ""
+ai:
+  apiUrl: "http://host.docker.internal:8090"
+  storagePath: ""

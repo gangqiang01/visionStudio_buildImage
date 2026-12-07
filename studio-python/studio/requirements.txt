@@ -1,0 +1,79 @@
+Flask==2.3.0
+Flask-Cors==5.0.1
+websockets>=11.0.1
+#webrtc
+aiortc==1.13.0
+aiohttp==3.12.13
+#av==14.4.0
+av==14.2.0
+
+#gpu
+nvidia-ml-py==13.580.82
+
+
+gitpython>=3.1.30
+matplotlib>=3.3
+numpy==1.26.4
+opencv-python>=4.1.1
+pillow>=10.3.0
+psutil  # system resources
+PyYAML>=5.3.1
+requests>=2.32.0
+scipy>=1.4.1
+thop>=0.1.1  # FLOPs computation
+torch>=1.8.0  # see https://pytorch.org/get-started/locally (recommended)
+torchvision>=0.9.0
+tqdm>=4.64.0
+ultralytics>=8.3.89  # https://ultralytics.com
+# protobuf<=3.20.1  # https://github.com/ultralytics/yolov5/issues/8012
+
+# OpenVINO
+openvino>=2024.6.0
+openvino-dev>=2024.6.0
+openvino-telemetry>=2025.1.0
+
+# OCR (feature step, framework=paddleocr) — separate deep learning framework
+# from the rest of the project (PyTorch); only needed if that framework is used
+paddlepaddle>=2.6.0  # or paddlepaddle-gpu, matching your CUDA version
+#paddlepaddle-gpu>=2.6.0
+paddleocr>=2.7.0
+
+# Face recognition (detection step framework=insightface + feature step
+# framework=face_match) — only needed if those frameworks are used. insightface
+# bundles face detection, landmark alignment, and ArcFace embedding extraction
+# in one package (runs on onnxruntime, not torch). For air-gapped/edge
+# deployments, pre-download the model pack (default "buffalo_l") and point the
+# detection step's `weight` at its local directory instead of relying on
+# insightface's automatic internet download.
+onnxruntime>=1.16.0  # or onnxruntime-gpu, matching your CUDA version
+insightface>=0.7.3
+
+# Logging ---------------------------------------------------------------------
+# tensorboard>=2.4.1
+# clearml>=1.2.0
+# comet
+
+# Plotting --------------------------------------------------------------------
+pandas>=1.1.4
+seaborn>=0.11.0
+
+# Export ----------------------------------------------------------------------
+# coremltools>=6.0  # CoreML export
+# onnx>=1.10.0  # ONNX export
+# onnx-simplifier>=0.4.1  # ONNX simplifier
+# nvidia-pyindex  # TensorRT export
+# nvidia-tensorrt  # TensorRT export
+# scikit-learn<=1.1.2  # CoreML quantization
+# tensorflow>=2.4.0,<=2.13.1  # TF exports (-cpu, -aarch64, -macos)
+# tensorflowjs>=3.9.0  # TF.js export
+# openvino-dev>=2023.0  # OpenVINO export
+
+# Deploy ----------------------------------------------------------------------
+setuptools>=70.0.0 # Snyk vulnerability fix
+# tritonclient[all]~=2.24.0
+
+# Extras ----------------------------------------------------------------------
+# ipython  # interactive notebook
+# mss  # screenshots
+# albumentations>=1.0.3
+# pycocotools>=2.0.6  # COCO mAP
