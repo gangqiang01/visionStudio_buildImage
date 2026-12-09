@@ -17,7 +17,7 @@ webrtc:
 log:
   file_enabled: true        # 是否将日志写入文件
   console_enabled: true     # 是否将日志输出到控制台
-  file: EdgeMindStudio.log  # 日志文件路径（相对于启动目录）
+  file: ./log/EdgeMindStudio.log  # 日志文件路径（相对于启动目录）
   level: INFO               # 生产环境关闭逐帧 DEBUG 日志，减少 Jetson CPU/I/O；排障时临时改回 DEBUG
   opencv_level: WARNING     # OpenCV/FFmpeg 原生日志级别；避免 DEBUG 模式逐帧刷屏
   max_bytes: 10485760       # 单个日志文件最大字节数 (默认 10 MB)
