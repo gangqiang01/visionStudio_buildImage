@@ -25,5 +25,5 @@ webserver:
   ssl_cert_file: ""
   ssl_key_file: ""
 ai:
-  apiUrl: "http://host.docker.internal:8090"
+  apiUrl: "http://127.0.0.1:8090"
   storagePath: ""

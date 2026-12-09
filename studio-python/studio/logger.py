@@ -72,14 +72,22 @@ if _log_cfg.get('file_enabled', True):
         os.path.dirname(os.path.abspath(__file__)),
         _log_cfg.get('file', 'EdgeMindStudio.log'),
     ))
-    _file_handler = RotatingFileHandler(
-        _log_file,
-        maxBytes=_log_cfg.get('max_bytes', 10 * 1024 * 1024),
-        backupCount=_log_cfg.get('backup_count', 3),
-        encoding='utf-8',
-    )
-    _file_handler.setFormatter(_formatter)
-    logger.addHandler(_file_handler)
+    _log_dir = os.path.dirname(_log_file)
+    try:
+        # RotatingFileHandler 不会自动创建父目录；配置里相对路径指向 ./log/，
+        # 首次启动或部署到新目录时该目录尚不存在，需主动创建，否则启动直接抛 FileNotFoundError。
+        os.makedirs(_log_dir, exist_ok=True)
+        _file_handler = RotatingFileHandler(
+            _log_file,
+            maxBytes=_log_cfg.get('max_bytes', 10 * 1024 * 1024),
+            backupCount=_log_cfg.get('backup_count', 3),
+            encoding='utf-8',
+        )
+        _file_handler.setFormatter(_formatter)
+        logger.addHandler(_file_handler)
+    except (OSError, ValueError) as e:
+        # 日志目录创建/文件打开失败不应阻断服务启动；退回仅控制台输出，便于现场排障。
+        print(f"[logger] file logging disabled: cannot open {_log_file}: {e}", file=sys.stderr)
 
 if _log_cfg.get('console_enabled', True):
     # 默认 StreamHandler 输出到 stderr，部分部署只采集 stdout，导致看不到日志。

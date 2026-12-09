@@ -2,9 +2,9 @@ version: '3'
 
 services:
   studio_python:
-    image: 172.21.73.109/visionstudio/studio-python:v2.0.0
+    image: 172.21.73.109/visionstudio/studio-python:v2.0.1
     restart: always
-    container_name: studioPython
+    container_name: studio_python
     network_mode: host
     privileged: true
     runtime: nvidia
@@ -19,8 +19,13 @@ services:
       - /usr/bin/tegrastats:/usr/bin/tegrastats
       - /sys:/sys
       - /tmp/.X11-unix:/tmp/.X11-unix
+      - /run/dbus:/run/dbus
+      - /var/run/avahi-daemon/socket:/var/run/avahi-daemon/socket
       - /home/user/project:/location/in/container
       - ./data/studio_python/:/opt/AI-demo/EdgeMindStudio/studio-python/data/
+      - ./data/studio_python/conf/config.yml:/opt/AI-demo/EdgeMindStudio/studio-python/config/config.yml
+      - ./data/studio_python/log/:/opt/AI-demo/EdgeMindStudio/studio-python/log/
+      - ./data/studio_go/AI/:/opt/AI-demo/EdgeMindStudio/studio-go/AI/
     environment:
       TZ: "Asia/Shanghai"
     dns:
@@ -29,32 +34,24 @@ services:
     logging:
       driver: json-file
       options:
-        max-size: "10m"
+        max-size: "1m"
 
   studio_go:
     image: 172.21.73.109/visionstudio/studio-go:v2.0.0
     restart: always
-    container_name: studioGo
+    container_name: studio_go
     depends_on:
       - studio_python
-    networks:
-      - studio_net
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
-    ports:
-      - "8080:8080"
+    network_mode: host
     volumes:
       - ./data/studio_go/db/:/opt/AI-demo/EdgeMindStudio/studio-go/data/
       - ./data/studio_go/AI/:/opt/AI-demo/EdgeMindStudio/studio-go/AI/
+      - ./data/studio_go/conf/:/opt/AI-demo/EdgeMindStudio/studio-go/conf/
+      - ./data/studio_go/log/:/opt/AI-demo/EdgeMindStudio/studio-go/log/
     environment:
       TZ: "Asia/Shanghai"
-    # 镜像为 Alpine，无 /bin/bash；run.sh 首行为 #!/bin/bash，故显式用 sh 调用
-    command: ["/bin/sh", "/opt/AI-demo/EdgeMindStudio/run.sh"]
+    command: /opt/AI-demo/EdgeMindStudio/run.sh
     logging:
       driver: json-file
       options:
-        max-size: "10m"
-
-networks:
-  studio_net:
-    driver: bridge
+        max-size: "1m"

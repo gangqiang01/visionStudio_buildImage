@@ -1,0 +1,42 @@
+FROM harbor.arfa.wise-paas.com/jetsondocker/jetpack6-pytorch-ai-demo:v0.0.1
+WORKDIR /opt/AI-demo/EdgeMindStudio/
+
+COPY ./studio/requirements.txt /opt/AI-demo/EdgeMindStudio/studio-python/requirements.txt
+# 安装 Python 依赖；随后卸载 pip 的 CPU 版 opencv-python（无 GStreamer/CUDA 后端，
+# 会遮蔽下面的 GPU 版）。ultralytics/insightface 等会传递性安装 opencv-python，
+# 故必须显式卸载。cryptography 已 pin 到 50.0.1（51.x 破坏 aiortc 1.13.0 的 DTLS 握手，
+# 导致 WebRTC connecting->failed）。
+RUN . /opt/AI-demo/bin/activate \
+    && pip install -r ./studio-python/requirements.txt -i https://mirrors.aliyun.com/pypi/simple \
+    && (pip uninstall -y opencv-python opencv-python-headless || true)
+
+# GPU OpenCV 4.10 的 cv2 绑定依赖 libhdf5_serial.so.103(hdf 模块) 与 libtesseract.so.4(text 模块)，
+# base image 里都没有，必须随 GStreamer/FFmpeg 一起装上，否则 import cv2 会 ImportError。
+RUN apt-get update && apt-get install -y \
+    libavdevice58 ffmpeg gstreamer1.0-plugins-bad gstreamer1.0-nice \
+    libhdf5-103 libtesseract4 fonts-noto-cjk
+
+# 安装自编译的 GPU/OpenCL 加速版 OpenCV 4.10（含 GStreamer 后端 + CUDA 模块），替代上面的 CPU 轮子。
+# install.sh 用相对路径，必须在 opencv-4.10-patch 目录内执行；它把库装到 /usr/local/opencv-4.10、
+# 写 ld.so.conf、ldconfig。由于 /opt/AI-demo venv 关闭了 system-site-packages，install.sh 放在
+# /usr/local/lib/python3.10/dist-packages 的 cv2.so 不会被 venv 看到，因此把整个 cv2 包（含
+# __init__.py + config-3.10.py + python-3.10/cv2.cpython-310-...so）拷进 venv site-packages，
+# 使应用 import cv2 命中 GPU 4.10。末尾断言 GStreamer 后端可用，否则 _camera.py 的 nvv4l2decoder
+# 硬解路径不会启用——构建直接失败。
+COPY ./opencv-4.10-patch /tmp/opencv-4.10-patch
+RUN mkdir -p /usr/local/lib/python3.10/dist-packages \
+    && cd /tmp/opencv-4.10-patch && bash install.sh \
+    && rm -rf /opt/AI-demo/lib/python3.10/site-packages/cv2 /opt/AI-demo/lib/python3.10/site-packages/cv2.so \
+    && cp -r /usr/local/opencv-4.10/lib/python3.10/dist-packages/cv2 /opt/AI-demo/lib/python3.10/site-packages/ \
+    && ldconfig \
+    && rm -rf /tmp/opencv-4.10-patch /usr/local/opencv-4.10.tar.gz /usr/local/*.deb \
+    && . /opt/AI-demo/bin/activate \
+    && python3 -c "import cv2; assert cv2.videoio_registry.hasBackend(cv2.CAP_GSTREAMER), 'GStreamer backend missing'; print('cv2', cv2.__version__, 'GStreamer OK')"
+
+COPY ./studio/ /opt/AI-demo/EdgeMindStudio/studio-python/
+COPY ./run.sh /opt/AI-demo/EdgeMindStudio/
+RUN ls /opt/AI-demo/EdgeMindStudio
+EXPOSE 8090 8765
+
+# 定义启动命令
+CMD ["/opt/AI-demo/EdgeMindStudio/run.sh"]
