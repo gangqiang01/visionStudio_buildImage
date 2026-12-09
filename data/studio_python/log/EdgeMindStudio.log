@@ -1,0 +1,97 @@
+2026-12-09 07:08:42,403 - EdgeMindStudio - INFO - _utils.py:251 - [OpenCV] version=4.10.0 CUDA=可用(1个设备) GStreamer=可用
+2026-12-09 07:08:42,629 - EdgeMindStudio - INFO - _camera.py:849 - Camera status heartbeat started: interval=5.0s, source_url=http://127.0.0.1:8080
+2026-12-09 07:08:43,327 - EdgeMindStudio - INFO - webrtc_gst.py:86 - GStreamer WebRTC 后端可用: hw_encoder='nvv4l2h264enc' (软件兜底=开)
+2026-12-09 07:08:43,331 - EdgeMindStudio - INFO - webrtc.py:139 - fd 上限: soft=1048576 -> 1048576, hard=1048576
+2026-12-09 07:08:47,720 - EdgeMindStudio - INFO - webrtc.py:641 - WebRTC服务器启动，监听端口8001...
+2026-12-09 07:11:52,816 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffe5ff77820>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:11:57,821 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffe5ff77fd0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:12:06,352 - EdgeMindStudio - INFO - _utils.py:251 - [OpenCV] version=4.10.0 CUDA=可用(1个设备) GStreamer=可用
+2026-12-09 07:12:06,591 - EdgeMindStudio - INFO - _camera.py:849 - Camera status heartbeat started: interval=5.0s, source_url=http://127.0.0.1:8080
+2026-12-09 07:12:06,598 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffefb84c8b0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:12:07,988 - EdgeMindStudio - INFO - webrtc_gst.py:86 - GStreamer WebRTC 后端可用: hw_encoder='nvv4l2h264enc' (软件兜底=开)
+2026-12-09 07:12:07,992 - EdgeMindStudio - INFO - webrtc.py:139 - fd 上限: soft=1048576 -> 1048576, hard=1048576
+2026-12-09 07:12:11,616 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffeaf3e3b50>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:12:12,389 - EdgeMindStudio - INFO - webrtc.py:641 - WebRTC服务器启动，监听端口8001...
+2026-12-09 07:16:21,801 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffe690322f0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:16:26,804 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffe69033c10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:16:43,758 - EdgeMindStudio - INFO - _utils.py:251 - [OpenCV] version=4.10.0 CUDA=可用(1个设备) GStreamer=可用
+2026-12-09 07:16:43,983 - EdgeMindStudio - INFO - _camera.py:849 - Camera status heartbeat started: interval=5.0s, source_url=http://127.0.0.1:8080
+2026-12-09 07:16:43,991 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff16440370>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:16:44,667 - EdgeMindStudio - INFO - webrtc_gst.py:86 - GStreamer WebRTC 后端可用: hw_encoder='nvv4l2h264enc' (软件兜底=开)
+2026-12-09 07:16:44,671 - EdgeMindStudio - INFO - webrtc.py:139 - fd 上限: soft=1048576 -> 1048576, hard=1048576
+2026-12-09 07:16:48,998 - EdgeMindStudio - WARNING - _camera.py:836 - Camera status heartbeat failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/aiStudio/cameras (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xfffe7f8b0790>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2026-12-09 07:16:49,043 - EdgeMindStudio - INFO - webrtc.py:641 - WebRTC服务器启动，监听端口8001...
+2026-12-09 07:16:57,855 - EdgeMindStudio - INFO - _camera.py:376 - CameraReader: source='rtsp://172.21.73.146:8554/live4' 使用 GStreamer/nvv4l2decoder 硬件解码 分辨率=1280x720 fps=0.0 硬解/硬编剩余名额=17/18
+2026-12-09 07:16:57,856 - EdgeMindStudio - INFO - _camera.py:427 - CameraReader: source='rtsp://172.21.73.146:8554/live4' decode_path=hardware, is_rtsp=True, gstreamer_available=True
+2026-12-09 07:16:57,859 - EdgeMindStudio - INFO - _advanced.py:978 - [32b6ca373ad94a2ea9165019fd10466f] algo_id=a93df3871bcf41199320d7e3bddbc2a4 detection device resolved: config_device='gpu', predict_device=0, using_gpu=True, cuda_available=True
+2026-12-09 07:17:00,946 - EdgeMindStudio - INFO - _camera.py:376 - CameraReader: source='rtsp://172.21.73.146:8554/live2' 使用 GStreamer/nvv4l2decoder 硬件解码 分辨率=1280x720 fps=0.0 硬解/硬编剩余名额=16/18
+2026-12-09 07:17:00,946 - EdgeMindStudio - INFO - _camera.py:427 - CameraReader: source='rtsp://172.21.73.146:8554/live2' decode_path=hardware, is_rtsp=True, gstreamer_available=True
+2026-12-09 07:17:00,953 - EdgeMindStudio - INFO - _advanced.py:978 - [fc0eb72358f7414da1cd6fdca5c46700] algo_id=c123b398987a49c18fad56de9921b723 detection device resolved: config_device='gpu', predict_device=0, using_gpu=True, cuda_available=True
+2026-12-09 07:17:00,953 - EdgeMindStudio - WARNING - _advanced.py:58 - 当前 ultralytics 版本不支持 use_cuda_graph 参数，TensorRT CUDAGraph 无法通过该参数禁用，建议升级 ultralytics
+2026-12-09 07:17:07,842 - EdgeMindStudio - INFO - notify.py:45 - [notify] POST http://127.0.0.1:8080/v1/aiStudio/notify id=fc0eb72358f7414da1cd6fdca5c46700 type=alert data=[{"algo_id": "c123b398987a49c18fad56de9921b723", "time": "2026-12-09 07:17:07", "type": "STAY", "level": 1, "data": {"duration": "2.05s", "duration_thresh": 2, "description": "\u76ee\u6807\u5728\u76d1\u63a7\u533a\u57df\u5185\u505c\u7559 2.05s\uff0c\u8d85\u8fc7\u8bbe\u5b9a\u9608\u503c 2 \u79d2\u3002"}}]
+2026-12-09 07:17:18,161 - EdgeMindStudio - INFO - notify.py:45 - [notify] POST http://127.0.0.1:8080/v1/aiStudio/notify id=32b6ca373ad94a2ea9165019fd10466f type=alert data=[{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:16", "type": "FIGHT", "level": 1, "data": {"track_ids": [9, 11, 12, 13], "duration": "2.01s", "duration_thresh": 2, "description": "\u68c0\u6d4b\u5230\u6253\u67b6\u884c\u4e3a\uff0c\u6301\u7eed 2.01s\u3002"}}]
+2026-12-09 07:17:18,303 - EdgeMindStudio - INFO - notify.py:45 - [notify] POST http://127.0.0.1:8080/v1/aiStudio/notify id=32b6ca373ad94a2ea9165019fd10466f type=alert data=[{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:16", "type": "FIGHT", "level": 0, "data": {"description": "\u6253\u67b6\u884c\u4e3a\u5df2\u505c\u6b62\uff0c\u544a\u8b66\u5df2\u6062\u590d\u3002"}}]
+2026-12-09 07:17:19,428 - EdgeMindStudio - WARNING - _camera.py:410 - CameraReader: source='/dev/video1' 硬件MJPEG解码不可用，回退软解（FFMPEG/V4L2）
+2026-12-09 07:17:19,444 - EdgeMindStudio - INFO - _camera.py:420 - CameraReader: source='/dev/video1' 本地相机配置: fourcc=YUYV, fps=30.0, target_fps=30.0, buffersize=1
+2026-12-09 07:17:19,445 - EdgeMindStudio - INFO - _camera.py:427 - CameraReader: source='/dev/video1' decode_path=software, is_rtsp=False, gstreamer_available=True
+2026-12-09 07:17:20,356 - EdgeMindStudio - INFO - notify.py:45 - [notify] POST http://127.0.0.1:8080/v1/aiStudio/notify id=32b6ca373ad94a2ea9165019fd10466f type=alert data=[{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:19", "type": "FIGHT", "level": 1, "data": {"track_ids": [9, 10, 12, 14], "duration": "2.00s", "duration_thresh": 2, "description": "\u68c0\u6d4b\u5230\u6253\u67b6\u884c\u4e3a\uff0c\u6301\u7eed 2.00s\u3002"}}]
+2026-12-09 07:17:22,202 - EdgeMindStudio - INFO - _advanced.py:978 - [59e838563cdf41d6a1c390047ee22fec] algo_id=dec5d73eabfa4b1c9790e6621a04ad66 detection device resolved: config_device='gpu', predict_device=0, using_gpu=True, cuda_available=True
+2026-12-09 07:17:24,257 - EdgeMindStudio - INFO - notify.py:45 - [notify] POST http://127.0.0.1:8080/v1/aiStudio/notify id=32b6ca373ad94a2ea9165019fd10466f type=alert data=[{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:22", "type": "FIGHT", "level": 0, "data": {"description": "\u6253\u67b6\u884c\u4e3a\u5df2\u505c\u6b62\uff0c\u544a\u8b66\u5df2\u6062\u590d\u3002"}}]
+2026-12-09 07:17:50,911 - EdgeMindStudio - WARNING - _camera.py:410 - CameraReader: source='/dev/video1' 硬件MJPEG解码不可用，回退软解（FFMPEG/V4L2）
+2026-12-09 07:17:50,929 - EdgeMindStudio - INFO - _camera.py:420 - CameraReader: source='/dev/video1' 本地相机配置: fourcc=YUYV, fps=30.0, target_fps=30.0, buffersize=1
+2026-12-09 07:17:52,762 - EdgeMindStudio - INFO - _camera.py:376 - CameraReader: source='rtsp://172.21.73.146:8554/live2' 使用 GStreamer/nvv4l2decoder 硬件解码 分辨率=1280x720 fps=0.0 硬解/硬编剩余名额=17/18
+2026-12-09 07:17:52,763 - EdgeMindStudio - INFO - _camera.py:427 - CameraReader: source='rtsp://172.21.73.146:8554/live2' decode_path=hardware, is_rtsp=True, gstreamer_available=True
+2026-12-09 07:17:52,767 - EdgeMindStudio - INFO - _advanced.py:978 - [fc0eb72358f7414da1cd6fdca5c46700] algo_id=c123b398987a49c18fad56de9921b723 detection device resolved: config_device='gpu', predict_device=0, using_gpu=True, cuda_available=True
+2026-12-09 07:17:53,891 - EdgeMindStudio - INFO - webrtc_gst.py:342 - GStreamer pipeline 已创建，等待 offer 后绑定 WebRTC sender: detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:53,894 - EdgeMindStudio - INFO - webrtc_gst.py:677 - 收到 offer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, m_lines=1, has_h264=True, h264_pt=102, directions=['a=recvonly']
+2026-12-09 07:17:53,901 - EdgeMindStudio - INFO - webrtc_gst.py:541 - GStreamer pipeline READY: detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:54,605 - EdgeMindStudio - INFO - webrtc_gst.py:730 - WebRTC remote description  : detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:54,606 - EdgeMindStudio - INFO - webrtc_gst.py:764 - WebRTC signaling-state: detect_id=fc0eb72358f7414da1cd6fdca5c46700, state=<enum GST_WEBRTC_SIGNALING_STATE_HAVE_REMOTE_OFFER of type GstWebRTC.WebRTCSignalingState>
+2026-12-09 07:17:54,606 - EdgeMindStudio - INFO - webrtc_gst.py:366 - 已设置 rtph264pay payload type: detect_id=fc0eb72358f7414da1cd6fdca5c46700, pt=102
+2026-12-09 07:17:54,608 - EdgeMindStudio - INFO - webrtc_gst.py:396 - WebRTC sink pad 创建成功: detect_id=fc0eb72358f7414da1cd6fdca5c46700, pad=sink_0
+2026-12-09 07:17:54,609 - EdgeMindStudio - INFO - webrtc_gst.py:427 - 已设置 transceiver codec-preferences=H264/PT102 detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:54,609 - EdgeMindStudio - INFO - webrtc_gst.py:452 - RTP -> WebRTC link 成功: detect_id=fc0eb72358f7414da1cd6fdca5c46700, src -> sink_0
+2026-12-09 07:17:54,609 - EdgeMindStudio - INFO - webrtc_gst.py:476 - WebRTC Transceiver: detect_id=fc0eb72358f7414da1cd6fdca5c46700, direction=<enum GST_WEBRTC_RTP_TRANSCEIVER_DIRECTION_SENDONLY of type GstWebRTC.WebRTCRTPTransceiverDirection>, current-direction=<enum GST_WEBRTC_RTP_TRANSCEIVER_DIRECTION_SENDONLY of type GstWebRTC.WebRTCRTPTransceiverDirection>, mid=None, mlineindex=0
+2026-12-09 07:17:54,609 - EdgeMindStudio - INFO - webrtc_gst.py:483 - WebRTC sink pad: detect_id=fc0eb72358f7414da1cd6fdca5c46700, pad=sink_0, linked=True
+2026-12-09 07:17:54,610 - EdgeMindStudio - INFO - webrtc_gst.py:476 - WebRTC Transceiver: detect_id=fc0eb72358f7414da1cd6fdca5c46700, direction=<enum GST_WEBRTC_RTP_TRANSCEIVER_DIRECTION_SENDONLY of type GstWebRTC.WebRTCRTPTransceiverDirection>, current-direction=<enum GST_WEBRTC_RTP_TRANSCEIVER_DIRECTION_SENDONLY of type GstWebRTC.WebRTCRTPTransceiverDirection>, mid=None, mlineindex=0
+2026-12-09 07:17:54,610 - EdgeMindStudio - INFO - webrtc_gst.py:483 - WebRTC sink pad: detect_id=fc0eb72358f7414da1cd6fdca5c46700, pad=sink_0, linked=True
+2026-12-09 07:17:54,612 - EdgeMindStudio - INFO - webrtc_gst.py:525 - GStreamer pipeline PLAYING: detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:54,643 - EdgeMindStudio - INFO - webrtc_gst.py:844 - 等待 rtph264pay caps 就绪再 create-answer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, attempt=1
+2026-12-09 07:17:54,730 - EdgeMindStudio - INFO - webrtc_gst.py:1275 - [gst-diag] peers=1 fd_count=110 (注册表):
+  [fc0eb72358f7414da1cd6fdca5c46700] state=playing ice=<enum GST_WEBRTC_ICE_CONNECTION_STATE_NEW of type GstWebRTC.WebRTCICEConnectionState> q=2 idle=0.0s flags=negotiating,PIPELINE_LIVE
+2026-12-09 07:17:54,916 - EdgeMindStudio - INFO - webrtc_gst.py:844 - 等待 rtph264pay caps 就绪再 create-answer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, attempt=10
+2026-12-09 07:17:55,370 - EdgeMindStudio - INFO - webrtc_gst.py:844 - 等待 rtph264pay caps 就绪再 create-answer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, attempt=25
+2026-12-09 07:17:55,823 - EdgeMindStudio - INFO - webrtc_gst.py:844 - 等待 rtph264pay caps 就绪再 create-answer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, attempt=40
+2026-12-09 07:17:56,125 - EdgeMindStudio - INFO - webrtc_gst.py:844 - 等待 rtph264pay caps 就绪再 create-answer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, attempt=50
+2026-12-09 07:17:56,156 - EdgeMindStudio - WARNING - webrtc_gst.py:849 - rtph264pay caps 等待超时，强行 create-answer: detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:56,157 - EdgeMindStudio - WARNING - webrtc_gst.py:888 - 打印协商状态失败 detect_id=fc0eb72358f7414da1cd6fdca5c46700: object of type 'Array' has no len()
+2026-12-09 07:17:56,160 - EdgeMindStudio - INFO - webrtc_gst.py:966 - ===== GStreamer ANSWER CREATED ===== detect_id=fc0eb72358f7414da1cd6fdca5c46700
+2026-12-09 07:17:56,161 - EdgeMindStudio - INFO - webrtc_gst.py:967 - Answer SDP:
+v=0
+o=- 7181234877992594092 2 IN IP4 0.0.0.0
+s=-
+t=0 0
+m=video 9 UDP/TLS/RTP/SAVPF 102
+c=IN IP4 0.0.0.0
+a=ice-ufrag:fQE27ak5U4lbYkQ5tJwJ7yFDJEWUWeu+
+a=ice-pwd:gVDUfK2f4W6qM4V32gBLHcZKsyjj/oMK
+a=mid:0
+a=rtcp-mux
+a=setup:active
+a=rtpmap:102 H264/90000
+a=rtcp-fb:102 nack pli
+a=rtcp-fb:102 ccm fir
+a=rtcp-fb:102 transport-cc
+a=fmtp:102 packetization-mode=1;level-asymmetry-allowed=1
+a=sendonly
+a=fingerprint:sha-256 23:ED:11:2B:AE:BD:5B:8D:2F:5C:D3:96:34:D9:E8:CB:5C:D0:2A:46:BB:A8:02:1E:6D:7D:A9:1A:9F:A7:17:2A
+
+2026-12-09 07:18:01,208 - EdgeMindStudio - INFO - webrtc_gst.py:546 - GStreamer ICE状态: detect_id=fc0eb72358f7414da1cd6fdca5c46700, state=<enum GST_WEBRTC_ICE_CONNECTION_STATE_CHECKING of type GstWebRTC.WebRTCICEConnectionState>
+2026-12-09 07:18:01,210 - EdgeMindStudio - INFO - webrtc.py:464 - WebRTC编码路径: detect_id=fc0eb72358f7414da1cd6fdca5c46700, encoder=gstreamer(nvv4l2h264enc), codec_hint='h264', total_peers=1, attempt=1
+2026-12-09 07:18:01,215 - EdgeMindStudio - INFO - webrtc_gst.py:546 - GStreamer ICE状态: detect_id=fc0eb72358f7414da1cd6fdca5c46700, state=<enum GST_WEBRTC_ICE_CONNECTION_STATE_CONNECTED of type GstWebRTC.WebRTCICEConnectionState>
+2026-12-09 07:18:01,216 - EdgeMindStudio - INFO - webrtc_gst.py:546 - GStreamer ICE状态: detect_id=fc0eb72358f7414da1cd6fdca5c46700, state=<enum GST_WEBRTC_ICE_CONNECTION_STATE_COMPLETED of type GstWebRTC.WebRTCICEConnectionState>
+2026-12-09 07:18:01,296 - EdgeMindStudio - INFO - _utils.py:294 - [resize_frame] GPU 路径可用(cv2.cuda.resize)，整帧 resize 走 CUDA
+2026-12-09 07:18:04,742 - EdgeMindStudio - INFO - webrtc_gst.py:1275 - [gst-diag] peers=1 fd_count=144 (注册表):
+  [fc0eb72358f7414da1cd6fdca5c46700] state=playing ice=<enum GST_WEBRTC_ICE_CONNECTION_STATE_COMPLETED of type GstWebRTC.WebRTCICEConnectionState> q=1 idle=0.0s flags=PIPELINE_LIVE
+2026-12-09 07:18:06,141 - EdgeMindStudio - INFO - webrtc_gst.py:1049 - 关闭 GStreamer peer: detect_id=fc0eb72358f7414da1cd6fdca5c46700, negotiating=False
+2026-12-09 07:18:06,160 - EdgeMindStudio - INFO - webrtc_gst.py:204 - 停止GStreamer轨道: detect_id=fc0eb72358f7414da1cd6fdca5c46700

@@ -1,0 +1,106 @@
+I1209 07:16:53.136476       8 studio.go:42] flag args: []
+I1209 07:16:53.136757       8 studio.go:44] This is EdgeMind log
+I1209 07:16:53.136771       8 studio.go:46] EdgeMind exec path is /opt/AI-demo/EdgeMindStudio/studio-go
+I1209 07:16:53.136792       8 studio.go:47] EdgeMind dir is /opt/AI-demo/EdgeMindStudio/studio-go
+I1209 07:16:53.136803       8 studio.go:48] EdgeMind path is ./EdgeMind-Studio-ARM64
+I1209 07:16:53.136881       8 cmd.go:160] ###########  Start the AI-Studio...! ###########
+I1209 07:16:53.137354       8 webserver.go:62] Start web server on :8080 
+E1209 07:16:58.145472       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:16:58.145472       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:16:58.145472       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:03.147443       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:03.147443       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:03.147443       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:05.583171       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:05.583171       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:05.583171       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+I1209 07:17:07.861511       8 ai_notify.go:60] receive deployname: 禁区检测, data: [{"algo_id": "c123b398987a49c18fad56de9921b723", "time": "2026-12-09 07:17:07", "type": "STAY", "level": 1, "data": {"duration": "2.05s", "duration_thresh": 2, "description": "\u76ee\u6807\u5728\u76d1\u63a7\u533a\u57df\u5185\u505c\u7559 2.05s\uff0c\u8d85\u8fc7\u8bbe\u5b9a\u9608\u503c 2 \u79d2\u3002"}}]
+E1209 07:17:10.564757       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:10.564757       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:17:10.564757       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+I1209 07:17:18.178315       8 ai_notify.go:60] receive deployname: fighting, data: [{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:16", "type": "FIGHT", "level": 1, "data": {"track_ids": [9, 11, 12, 13], "duration": "2.01s", "duration_thresh": 2, "description": "\u68c0\u6d4b\u5230\u6253\u67b6\u884c\u4e3a\uff0c\u6301\u7eed 2.01s\u3002"}}]
+I1209 07:17:18.319207       8 ai_notify.go:60] receive deployname: fighting, data: [{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:16", "type": "FIGHT", "level": 0, "data": {"description": "\u6253\u67b6\u884c\u4e3a\u5df2\u505c\u6b62\uff0c\u544a\u8b66\u5df2\u6062\u590d\u3002"}}]
+I1209 07:17:20.372836       8 ai_notify.go:60] receive deployname: fighting, data: [{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:19", "type": "FIGHT", "level": 1, "data": {"track_ids": [9, 10, 12, 14], "duration": "2.00s", "duration_thresh": 2, "description": "\u68c0\u6d4b\u5230\u6253\u67b6\u884c\u4e3a\uff0c\u6301\u7eed 2.00s\u3002"}}]
+I1209 07:17:24.272508       8 ai_notify.go:60] receive deployname: fighting, data: [{"algo_id": "a93df3871bcf41199320d7e3bddbc2a4", "time": "2026-12-09 07:17:22", "type": "FIGHT", "level": 0, "data": {"description": "\u6253\u67b6\u884c\u4e3a\u5df2\u505c\u6b62\uff0c\u544a\u8b66\u5df2\u6062\u590d\u3002"}}]
+E1209 07:17:44.381901       8 aiDetectStatusManager.go:76] heartbeat closed deployment, 59e838563cdf41d6a1c390047ee22fec
+E1209 07:17:44.381901       8 aiDetectStatusManager.go:76] heartbeat closed deployment, 59e838563cdf41d6a1c390047ee22fec
+E1209 07:17:44.381901       8 aiDetectStatusManager.go:76] heartbeat closed deployment, 59e838563cdf41d6a1c390047ee22fec
+I1209 07:17:44.385576       8 aiDetectStatusManager.go:166] stop deployment post request responce: {"code":200,"data":"","msg":"success"}
+E1209 07:18:31.022735       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/ec8bd5471a7646ebad26ad9b23149d6f/04.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/ec8bd5471a7646ebad26ad9b23149d6f/04.png: no such file or directory
+E1209 07:18:31.022735       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/ec8bd5471a7646ebad26ad9b23149d6f/04.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/ec8bd5471a7646ebad26ad9b23149d6f/04.png: no such file or directory
+E1209 07:18:31.022735       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/ec8bd5471a7646ebad26ad9b23149d6f/04.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/ec8bd5471a7646ebad26ad9b23149d6f/04.png: no such file or directory
+E1209 07:18:31.022992       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png: no such file or directory
+E1209 07:18:31.022992       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png: no such file or directory
+E1209 07:18:31.022992       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png: no such file or directory
+E1209 07:18:31.023216       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:31.023216       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:31.023216       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:31.023557       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:31.023557       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:31.023557       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:35.798876       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png: no such file or directory
+E1209 07:18:35.798876       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png: no such file or directory
+E1209 07:18:35.798876       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/8226af235749458499a9aae5e76d20e8/03.png: no such file or directory
+E1209 07:18:35.799003       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:35.799003       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:35.799003       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:35.799648       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:35.799648       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:35.799648       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:42.562340       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:42.562340       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:42.562340       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/37b2360d73e2498ab95e1dc9676d85af/02.png: no such file or directory
+E1209 07:18:42.562340       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:42.562340       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:42.562340       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:46.232604       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:46.232604       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+E1209 07:18:46.232604       8 face_gallery_api.go:205] face gallery photo: /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png not exist: error: stat /opt/AI-demo/EdgeMindStudio/studio-go/AI/FaceGallery/429485ac7f7341f290b53f7b1456a512/01.png: no such file or directory
+I1209 07:20:33.097086       8 websocket.go:31] Close event websocket channel: EOF
+E1209 07:20:40.084284       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:20:40.084284       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:20:40.084284       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:20:45.070896       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:20:45.070896       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:20:45.070896       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:10.123729       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:10.123729       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:10.123729       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:27.998948       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:27.998948       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:27.998948       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+I1209 07:21:29.956496       8 monitor.go:157] SaveMonitor: id: 9283a83588af4c03ae3cf7d68089247e, status: disable, value: 80, delay: 0min
+I1209 07:21:32.444481       8 monitor.go:157] SaveMonitor: id: 268d6f96766f4e1ab2e04fba7500c141, status: disable, value: 90, delay: 0min
+E1209 07:21:41.358093       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:41.358093       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:41.358093       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:46.353357       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:46.353357       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:46.353357       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:51.354033       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:51.354033       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:51.354033       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:56.354185       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:56.354185       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:21:56.354185       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:01.353991       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:01.353991       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:01.353991       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:06.354341       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:06.354341       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:06.354341       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:11.353548       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:11.353548       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:11.353548       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:16.352530       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:16.352530       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:16.352530       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:21.350949       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:21.350949       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:21.350949       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:26.351016       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:26.351016       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:26.351016       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:31.351927       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:31.351927       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error
+E1209 07:22:31.351927       8 sys_utils.go:556] output: , err: fork/exec /usr/sbin/nvidia-smi: exec format error

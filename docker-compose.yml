@@ -2,7 +2,7 @@ version: '3'
 
 services:
   studio_python:
-    image: 172.21.73.109/visionstudio/studio-python:v2.0.1
+    image: 172.21.73.109/visionstudio/studio-python:v2.0.0
     restart: always
     container_name: studio_python
     network_mode: host
