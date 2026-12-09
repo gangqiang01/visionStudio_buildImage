@@ -1,0 +1,9 @@
+# ---- 运行时数据（保留在本地，不纳入版本库）----
+data/studio_go/db/
+data/studio_go/log/
+
+# ---- 超过 GitHub 100MB 限制的大文件（保留在本地，不入库）----
+studio-python/opencv-4.10-patch/*.tar.gz
+data/studio_go/AI/AiModel/9af0e4aaee7a4e17825b7e6134e24ffb/models/buffalo_l/w600k_r50.onnx
+data/studio_go/AI/AiModel/4da018fb0406459883cfd8e6ba39c9f1/models/buffalo_l/1k3d68.onnx
+data/studio_go/AI/AiModel/8200d9f67eef40978b7b0b63f69bc015/resnet50.pth
