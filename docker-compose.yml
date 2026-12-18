@@ -43,13 +43,16 @@ services:
     depends_on:
       - studio_python
     network_mode: host
+    pid: host
     volumes:
+      - /usr/bin/tegrastats:/usr/bin/tegrastats
       - ./data/studio_go/db/:/opt/AI-demo/EdgeMindStudio/studio-go/data/
       - ./data/studio_go/AI/:/opt/AI-demo/EdgeMindStudio/studio-go/AI/
       - ./data/studio_go/conf/:/opt/AI-demo/EdgeMindStudio/studio-go/conf/
       - ./data/studio_go/log/:/opt/AI-demo/EdgeMindStudio/studio-go/log/
     environment:
       TZ: "Asia/Shanghai"
+      HOST_PROC_MOUNTINFO: "/proc/self/mountinfo"
     command: /opt/AI-demo/EdgeMindStudio/run.sh
     logging:
       driver: json-file
